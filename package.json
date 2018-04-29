@@ -8,8 +8,8 @@
     "npm": "5.6.0"
   },
   "scripts": {
-    "start": "node index.js",
-    "build": "cd client && ng build --prod --env=prod"
+    "start": "node init && node index.js",
+    "build": "node init && cd client && ng build --prod --env=prod"
   },
   "keywords": [
     "Hotel",
